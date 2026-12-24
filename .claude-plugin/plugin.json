@@ -1,7 +1,7 @@
 {
   "name": "webbrain-cloud",
-  "version": "1.0.0",
-  "description": "Ask about an open tab in your WebBrain Cloud browser, replay a saved workflow and check the result.",
+  "version": "1.1.0",
+  "description": "Save once. Replay in parallel. Run one saved WebBrain Cloud workflow in 2–10 browsers and check each result.",
   "author": { "name": "WebBrain", "url": "https://webbrain.cloud/" },
   "homepage": "https://webbrain.cloud/",
   "privacyPolicyUrl": "https://webbrain.cloud/plugin/privacy",

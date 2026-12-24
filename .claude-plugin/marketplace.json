@@ -1,12 +1,12 @@
 {
   "name": "webbrain",
-  "metadata": { "description": "WebBrain Cloud tools for using your cloud browsers with Claude." },
+  "metadata": { "description": "Save once. Replay in parallel. Use WebBrain Cloud browsers with Claude." },
   "owner": { "name": "WebBrain" },
   "plugins": [
     {
       "name": "webbrain-cloud",
       "source": "./",
-      "description": "Inspect an open tab, replay a saved browser workflow and follow the result in WebBrain Cloud."
+      "description": "Save a Cloud task as a workflow, replay it across 2–10 browsers or compare their open tabs."
     }
   ]
 }

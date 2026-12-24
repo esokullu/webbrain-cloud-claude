@@ -1,6 +1,8 @@
 # WebBrain Cloud
 
-Ask Claude a question about a page already open in your cloud browser. For repeatable tasks, choose a workflow you saved in WebBrain Cloud and follow its progress from the same conversation.
+**Save once. Replay in parallel.**
+
+Import a workflow from the WebBrain browser extension into Cloud, or save the steps of a successful Cloud Act task as a named workflow. Ask Claude to replay it in 2–10 independent, ready cloud browsers with a different set of inputs for each one. You can also compare open tabs by asking the same question across browsers.
 
 ## Install in Claude Code
 
@@ -19,11 +21,14 @@ Sign in to the [Cloud dashboard](https://webbrain.cloud/), choose a ready browse
 
 ## Try it
 
-- “Which of my cloud browsers are ready?”
-- “List my saved workflows and the inputs each one needs.”
-- “Summarize the page open in my staging browser without clicking anything.”
+- “Save Cloud Act run `<run_id>` as Check returns. Leave the browsers as they are.”
+- “Which inputs does Check returns take? Show me the starting site.”
+- “Replay Check returns in the US and UK browsers. Confirm both targets and inputs with me first.”
+- “Compare the return windows shown on the two active tabs. Leave the pages unchanged.”
 
-Questions read the current tab. A replay can submit forms and change website data. Select the correct starting page and check the workflow before running it. Handle permission requests in the dashboard. Stopping a run cannot undo earlier actions or stop browser hosting.
+The original browser must still have the task trace. To save a workflow, grant `webbrain.read` and `webbrain.workflows.write`. Reconnect if your existing authorization lacks the new permission. Questions and replays use `webbrain.read` and `webbrain.run`.
+
+Questions read the current tab. A replay can submit forms and change website data. Review each browser’s starting page and inputs before confirming. Check each result separately. A failure in one browser can leave others running. Avoid automatic retries. Handle prompts in the dashboard. Stopping a run cannot undo earlier actions or stop browser hosting.
 
 Runs use your existing account resources. The configured model may receive page content. Review [privacy](https://webbrain.cloud/plugin/privacy), [terms](https://webbrain.cloud/plugin/terms) and [setup help](https://webbrain.cloud/plugin/support). Revoke access through [Connected apps](https://webbrain.cloud/oauth/connections).
 
