@@ -1,0 +1,12 @@
+{
+  "name": "webbrain",
+  "metadata": { "description": "WebBrain Cloud tools for using your cloud browsers with Claude." },
+  "owner": { "name": "WebBrain" },
+  "plugins": [
+    {
+      "name": "webbrain-cloud",
+      "source": "./",
+      "description": "Inspect an open tab, replay a saved browser workflow and follow the result in WebBrain Cloud."
+    }
+  ]
+}

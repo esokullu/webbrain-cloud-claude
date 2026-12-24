@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "webbrain-cloud": {
+      "type": "http",
+      "url": "https://webbrain.cloud/mcp"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "webbrain-cloud",
+  "version": "1.0.0",
+  "description": "Ask about an open tab in your WebBrain Cloud browser, replay a saved workflow and check the result.",
+  "author": { "name": "WebBrain", "url": "https://webbrain.cloud/" },
+  "homepage": "https://webbrain.cloud/",
+  "privacyPolicyUrl": "https://webbrain.cloud/plugin/privacy",
+  "license": "GPL-3.0-or-later"
+}
